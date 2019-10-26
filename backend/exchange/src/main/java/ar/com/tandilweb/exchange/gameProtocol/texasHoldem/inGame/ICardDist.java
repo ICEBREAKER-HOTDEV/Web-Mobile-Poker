@@ -5,7 +5,7 @@ import ar.com.tandilweb.exchange.gameProtocol.texasHoldem.InGameSchema;
 public class ICardDist extends InGameSchema {
 	
 	public int position;
-	public SchemaCards[] cards;
+	public SchemaCard[] cards;
 	
 	public ICardDist() {
 		super("iCardDist");
